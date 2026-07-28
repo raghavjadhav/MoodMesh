@@ -5,7 +5,7 @@ services:
     region: ohio # You can change this to your preferred region
     plan: free
     rootDir: backend
-    buildCommand: bun install
+    buildCommand: npm install -g bun && bun install
     startCommand: bun run index.ts
     envVars:
       - key: SUPABASE_PROJECT_ID
@@ -15,4 +15,4 @@ services:
       - key: COUNSELOR_EMAIL_ALLOWLIST
         value: 2025000649@mssu.ac.in,2025000849@mssu.ac.in,2024000535@mssu.ac.in,leomanthan10@gmail.com
       - key: CORS_ORIGIN
-        value: http://localhost:5173
+        value: "*"
