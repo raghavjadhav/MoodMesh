@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
+import { motion } from 'framer-motion'
 import { Canvas, useFrame } from '@react-three/fiber'
 import gsap from 'gsap'
 import * as THREE from 'three'
@@ -102,8 +103,10 @@ export default function LoadingPage() {
   }, [navigate])
 
   return (
-    <div
+    <motion.div
       ref={containerRef}
+      exit={{ opacity: 0 }}
+      transition={{ duration: 0 }}
       className="fixed inset-0 bg-background flex items-center justify-center overflow-hidden"
     >
       {/* 3D Background */}
@@ -151,6 +154,6 @@ export default function LoadingPage() {
           />
         </div>
       </div>
-    </div>
+    </motion.div>
   )
 }

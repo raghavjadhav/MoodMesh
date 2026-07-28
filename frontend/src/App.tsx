@@ -26,7 +26,12 @@ function App() {
     isBrowser && (globalThis.window.innerWidth < 768 || 'ontouchstart' in globalThis.window)
 
   const [isMobile, setIsMobile] = useState(() => isTouchMobile())
-  const [showLoading, setShowLoading] = useState(true)
+  const [showLoading, setShowLoading] = useState(() => {
+    if (typeof window !== 'undefined') {
+      return !sessionStorage.getItem('hasVisited')
+    }
+    return true
+  })
 
   useEffect(() => {
     // Keep mobile detection only for cursor behavior.
@@ -45,14 +50,10 @@ function App() {
   }, [isBrowser])
 
   useEffect(() => {
-    // Show loading page on first visit
-    const hasVisited = sessionStorage.getItem('hasVisited')
-    if (hasVisited) {
-      setShowLoading(false)
-    } else {
+    if (typeof window !== 'undefined' && !sessionStorage.getItem('hasVisited')) {
       sessionStorage.setItem('hasVisited', 'true')
     }
-  }, [location.pathname])
+  }, [])
 
   const isLoadingPage = location.pathname === '/loading'
 
