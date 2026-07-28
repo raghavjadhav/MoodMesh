@@ -9,10 +9,10 @@ services:
     startCommand: bun run index.ts
     envVars:
       - key: SUPABASE_PROJECT_ID
-        sync: false
+        value: eehpxuuxyckrkuinkind
       - key: SUPABASE_SERVICE_ROLE_KEY
-        sync: false
+        value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.
       - key: COUNSELOR_EMAIL_ALLOWLIST
-        sync: false
+        value: 2025000649@mssu.ac.in,2025000849@mssu.ac.in,2024000535@mssu.ac.in,leomanthan10@gmail.com
       - key: CORS_ORIGIN
-        sync: false
+        value: http://localhost:5173
