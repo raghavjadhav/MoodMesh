@@ -53,7 +53,11 @@ function App() {
     if (typeof window !== 'undefined' && !sessionStorage.getItem('hasVisited')) {
       sessionStorage.setItem('hasVisited', 'true')
     }
-  }, [])
+    
+    if (location.pathname !== '/loading') {
+      setShowLoading(false)
+    }
+  }, [location.pathname])
 
   const isLoadingPage = location.pathname === '/loading'
 
