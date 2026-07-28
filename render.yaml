@@ -11,7 +11,7 @@ services:
       - key: SUPABASE_PROJECT_ID
         value: eehpxuuxyckrkuinkind
       - key: SUPABASE_SERVICE_ROLE_KEY
-        value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.
+        value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVlaHB4dXV4eWNrcmt1aW5raW5kIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NjIzODcyNiwiZXhwIjoyMDkxODE0NzI2fQ.eiyVgjdeUWyEiUAicC17K_HMO0gMuPRjkpw9bzp0IOs
       - key: COUNSELOR_EMAIL_ALLOWLIST
         value: 2025000649@mssu.ac.in,2025000849@mssu.ac.in,2024000535@mssu.ac.in,leomanthan10@gmail.com
       - key: CORS_ORIGIN
