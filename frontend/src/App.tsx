@@ -52,7 +52,7 @@ function App() {
     } else {
       sessionStorage.setItem('hasVisited', 'true')
     }
-  }, [])
+  }, [location.pathname])
 
   const isLoadingPage = location.pathname === '/loading'
 
