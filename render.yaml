@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: moodmesh-backend
+    env: node
+    region: ohio # You can change this to your preferred region
+    plan: free
+    rootDir: backend
+    buildCommand: bun install
+    startCommand: bun run index.ts
+    envVars:
+      - key: SUPABASE_PROJECT_ID
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: COUNSELOR_EMAIL_ALLOWLIST
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
