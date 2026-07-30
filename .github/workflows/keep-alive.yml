@@ -2,8 +2,8 @@ name: Keep Backend Alive
 
 on:
   schedule:
-    # Runs every 14 minutes to prevent Render's 15-minute inactivity sleep
-    - cron: "*/14 * * * *"
+    # Runs every 10 minutes to prevent Render's 15-minute inactivity sleep (buffer for GH delays)
+    - cron: "*/10 * * * *"
   workflow_dispatch: # Allows manual triggering if needed
 
 jobs:
